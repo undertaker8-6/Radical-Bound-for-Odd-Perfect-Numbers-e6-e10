@@ -1,6 +1,6 @@
 # Effective bounds and finite exceptions · 有效界与逐例排除
 
-[Current tasks · 任务表](OPEN_CASES.md) · [Theorems · 定理](PREREQUISITES.md) · [Discussion · 认领](https://github.com/undertaker8-6/Radical-Bound-for-Odd-Perfect-Numbers-e6-e10/issues)
+[Current tasks · 任务表](OPEN_CASES.md) · [Theorems · 定理](PREREQUISITES.md) · [Issue #3 · 认领任务](https://github.com/undertaker8-6/Radical-Bound-for-Odd-Perfect-Numbers-e6-e10/issues/3)
 
 Here $N$ is one odd integer with $\sigma(N)=2N$, $3\nmid N$ and $\operatorname{rad}(N)^2\ge N$. Write $F_n(x)=1+x+\cdots+x^{n-1}$ and $f=F_3$. A row $x^a\parallel N$ supplies $v_y(F_{a+1}(x))$ copies of $y$. Its length is $a+1$. At odd primes the incoming total equals the exponent in $N$.
 

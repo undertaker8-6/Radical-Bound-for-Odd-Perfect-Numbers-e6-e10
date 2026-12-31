@@ -1,6 +1,6 @@
 # Prerequisite lemmas · 前置引理手册
 
-[Overview · 总览](README.md) · [Branch table · 分支表](OPEN_CASES.md) · [Six · 六次](e6.md) · [Ten · 十次](e10.md)
+[Issue #3 · 认领任务](https://github.com/undertaker8-6/Radical-Bound-for-Odd-Perfect-Numbers-e6-e10/issues/3) · [Overview · 总览](README.md) · [Branch table · 分支表](OPEN_CASES.md) · [Six · 六次](e6.md) · [Ten · 十次](e10.md)
 
 The [current table](OPEN_CASES.md) states the scope for each active case. Sections 1–3 below give shared inputs. Later local and entry lemmas apply only under their own hypotheses. **External input** means a result used in the form cited. **Reduction input** means a step of the proposed reduction that contributors may assume explicitly. **Local argument** means the proof or calculation is supplied here or in the linked note. A contribution may replace any input by a proof or identify a missing hypothesis.
 

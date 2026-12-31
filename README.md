@@ -13,7 +13,7 @@ $$
 
 **Open problem · 全称命题尚未证明**
 
-[Claim a case · 认领任务](https://github.com/undertaker8-6/Radical-Bound-for-Odd-Perfect-Numbers-e6-e10/issues) · [Full case table · 未决分支表](OPEN_CASES.md) · [Inputs · 前置引理](PREREQUISITES.md) · [Finite cases · 逐例入口](FINITE.md)
+[Issue #3 · 认领任务](https://github.com/undertaker8-6/Radical-Bound-for-Odd-Perfect-Numbers-e6-e10/issues/3) · [Full case table · 未决分支表](OPEN_CASES.md) · [Inputs · 前置引理](PREREQUISITES.md) · [Finite cases · 逐例入口](FINITE.md)
 
 ## Where to start · 从哪里开始
 

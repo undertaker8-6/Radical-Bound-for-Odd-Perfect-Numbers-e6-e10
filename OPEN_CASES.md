@@ -1,6 +1,6 @@
 # Remaining cases for $3\nmid N$ · 未决分支与协作范围
 
-[Overview · 总览](README.md) · [Claim a case · 认领](https://github.com/undertaker8-6/Radical-Bound-for-Odd-Perfect-Numbers-e6-e10/issues) · [Definitions · 前置引理](PREREQUISITES.md) · [Ten · 十次表](cases/README.md) · [Finite cases · 逐例](FINITE.md)
+[Overview · 总览](README.md) · [Issue #3 · 认领任务](https://github.com/undertaker8-6/Radical-Bound-for-Odd-Perfect-Numbers-e6-e10/issues/3) · [Definitions · 前置引理](PREREQUISITES.md) · [Ten · 十次表](cases/README.md) · [Finite cases · 逐例](FINITE.md)
 
 **Working convention.** For this call use the two conclusions below as inputs. We credit the arguments to [gfhdhytghd/math](https://github.com/gfhdhytghd/math/blob/9b6f9f1760682ec439fa1ae091688c224922434c/odd-perfect-e6-e10/README.md) at revision [9b6f9f1](https://github.com/gfhdhytghd/math/blob/9b6f9f1760682ec439fa1ae091688c224922434c/odd-perfect-e6-e10/research/README.md). The author presents candidate proofs. We checked the scope and the list of labels. Independent verification of the proofs is a separate question. Please build on these conclusions without repeating them.
 

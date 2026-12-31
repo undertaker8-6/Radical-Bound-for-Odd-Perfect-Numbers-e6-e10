@@ -1,6 +1,6 @@
 # Decic allocations · 十次分配清单
 
-[Scope and inputs · 适用范围与前提](../OPEN_CASES.md) · [T20](T20.csv) · [T11](T11.csv) · [Checker · 核对与筛选](check.py)
+[Issue #3 · 认领任务](https://github.com/undertaker8-6/Radical-Bound-for-Odd-Perfect-Numbers-e6-e10/issues/3) · [Scope and inputs · 适用范围与前提](../OPEN_CASES.md) · [T20](T20.csv) · [T11](T11.csv) · [Checker · 核对与筛选](check.py)
 
 Take $e=10$, $5R>11$ and $\nu=0$. In both tables, square rows supply a total of two copies of $Z$. **The distribution is different from the 23 labels in [Issue 2](https://github.com/undertaker8-6/Radical-Bound-for-Odd-Perfect-Numbers-e6-e10/issues/2).** That task had $g=2$, $K_Z=0$ and a single square row giving both copies.
 
