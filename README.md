@@ -11,51 +11,41 @@ N\text{ odd},\quad \sigma(N)=2N,\quad 3\nmid N
 \mathrm{rad}(N)=\prod_{\ell\mid N,\ \ell\ \mathrm{prime}}\ell.
 $$
 
-[Prerequisite lemmas · 前置引理](PREREQUISITES.md) · [Open cases · 未决分支表](OPEN_CASES.md) · [All issues · 讨论](https://github.com/undertaker8-6/Radical-Bound-for-Odd-Perfect-Numbers-e6-e10/issues)
+**Open problem · 全称命题尚未证明**
 
-## Two ways to contribute · 两个协作题
+[Claim a case · 认领任务](https://github.com/undertaker8-6/Radical-Bound-for-Odd-Perfect-Numbers-e6-e10/issues) · [Full case table · 未决分支表](OPEN_CASES.md) · [Inputs · 前置引理](PREREQUISITES.md) · [Finite cases · 逐例入口](FINITE.md)
 
-### Six · 复核端点并推进更低区间
+## Where to start · 从哪里开始
 
-The new [endpoint argument](sixEndpoint.md) gives $4/5<R<17/15$ under the stated assumptions for $e=6$, $(\nu,g,h)=(1,0,3)$. Please check the passage to equality, or prove a new bound on a smaller interval. In $1<R<17/15$ the earlier work gives $Q\ge2R+5$ and only one pole. The range $4/5<R\le1$ still needs separate treatment.
+For this round we take the two results reported by [gfhdhytghd/math](https://github.com/gfhdhytghd/math/blob/9b6f9f1760682ec439fa1ae091688c224922434c/odd-perfect-e6-e10/README.md) as inputs. The [sextic argument including the two-pole supplement](https://github.com/gfhdhytghd/math/blob/9b6f9f1760682ec439fa1ae091688c224922434c/odd-perfect-e6-e10/research/e6-ancestors.md) covers $(\nu,g,h)=(1,0,3)$. The [decic index](https://github.com/gfhdhytghd/math/blob/9b6f9f1760682ec439fa1ae091688c224922434c/odd-perfect-e6-e10/label-index.csv) covers exactly the 23 remaining single-row labels from the original call. **Please skip these two tasks.** Their scope, attribution and assumptions are recorded in [the case table](OPEN_CASES.md).
 
-六次指定分支已有条件补证排除 $R=17/15$。欢迎复核两目标代价中的严格号，或推进更低区间。$1<R<17/15$ 可用单极点与 $Q\ge2R+5$；$4/5<R\le1$ 须另行论证。
+本轮按协作约定采用 [gfhdhytghd 的研究稿](https://github.com/gfhdhytghd/math/blob/9b6f9f1760682ec439fa1ae091688c224922434c/odd-perfect-e6-e10/research/README.md)所声明的两项结论。[原题 1](https://github.com/undertaker8-6/Radical-Bound-for-Odd-Perfect-Numbers-e6-e10/issues/1) 的六次指定分配和[原题 2](https://github.com/undertaker8-6/Radical-Bound-for-Odd-Perfect-Numbers-e6-e10/issues/2) 的十次单行 23 项无需再做。两者都针对指定类型的无穷反例子列。原作者将稿件列为候选证明，采用它们开展后续研究不代表全文已经独立审定。
 
-[Issue #1 · Review or claim an interval](https://github.com/undertaker8-6/Radical-Bound-for-Odd-Perfect-Numbers-e6-e10/issues/1) · [Earlier notes · 六次前稿](e6.md) · [Endpoint verifier · 端点核验](sixEndpoint.py)
+| Choose · 认领 | First goal · 从这里入手 |
+|---|---|
+| [S1 and S0 · 六次](OPEN_CASES.md) | For $\nu=1$ cover the four remaining $(g,h)$ pairs. For $\nu=0$ split by $\lambda$. · 单份交叉余四组，另处理 $\nu=0$ |
+| [T20 · 十次双行](cases/README.md) | Two different square rows pay $Z$ once each. Start with the 667 labels at $h=0$. · 优先处理两行各给一份的零回供 |
+| [T11 · 十次外部一份](cases/README.md) | Track the external payer of $Z$ and both possible square-row partitions. · 区分单行与双行，保留同源支付 |
+| [T10, T01, T00 · 十次其余上段](OPEN_CASES.md) | Cover the partitions of three or four square-row contributions. · 覆盖三份、四份的全部分拆 |
+| [E, F5, F7, F2, G · 有效界、逐例与全局合并](FINITE.md) | Bound or exclude every remaining integer, including exceptions to asymptotic reductions. · 覆盖有效阈值、有限例外和所有等号边界 |
 
-### Ten · 按实际来源排除开放项
+The [two new CSV files](cases/README.md) include both priority cases and provisional cuts. A proof of a whole family can cover both at once. The following commands check the lists, count one family and display a single example. Python 3.9+ suffices.
 
-The [type-0 replay](e10/README.md) regenerates 139 labels and checks two screens. There are 23 open labels with $\lambda=h=0$. For 14 of them $k>0$ supplies a route to covering the roots of $W$. The other nine need a further argument. A proof for one label is welcome.
-
-十次上段只取 $g=2,K_Z=0$ 且同一条平方行给 $Z$ 两份。139 项经两轮筛选留下 23 项。正 $k$ 的 14 项都是 QE，可先研究外部行的剩余支付；零 $k$ 的 9 项由 5 项 QE 和 4 项 QQ 组成，需另证根覆盖或绕开它。
-
-[Issue #2 · Claim a family or label](https://github.com/undertaker8-6/Radical-Bound-for-Odd-Perfect-Numbers-e6-e10/issues/2) · [Working notes · 十次分稿](e10.md) · [CSV · 入口表](e10-labels.csv)
-
-## Reproduce the checks · 本地复算
-
-Run from the repository root using Node.js 18+ and Python 3.9+. All commands use only standard libraries.
-在仓库根目录运行，无需安装第三方依赖。Windows 上如使用 python 启动器，可将 python3 换为 python。
+两张新表分别保留 2,000 和 6,707 个分配标签。试筛建议排除的项仍在表内，完整证明需一并覆盖。可在仓库根目录执行以下命令，Windows 可将 python3 换成 python。
 
 ~~~sh
-node sixSHigh.cjs
-node sixX.cjs
-python3 sixEndpoint.py
-node e10/replay.cjs
+python3 cases/check.py
+python3 cases/check.py T20 --h 0 --status priority
+python3 cases/check.py --id T11-6288 --csv
 ~~~
 
-The endpoint verifier gives one survivor under the weak bound, then zero under each of two separate refinements. The decic run compares every CSV field and gives $139=98+18+23$. For one example, try the following command.
+Please claim a group or filter in the issue, including the hypotheses, exact coverage, proof or replay command, and any residual cases. Chinese and English are welcome. If a new argument covers more than one group, give the map once and list all affected IDs.
 
-端点程序先用弱界留一项，再用两种加强各得零项。十次程序逐键核对 CSV。下面这条 QQ 记录在分拆筛后留下给付串 321111。
+请在 Issue 留言认领分支、筛选条件或单个编号。提交时写明假设、覆盖范围、证明或复算命令及余项。欢迎中英文。统一引理可一次提交并注明所覆盖的分组。
 
-~~~sh
-node e10/replay.cjs --id 0:0:0:0:1:0:0-QQ
-~~~
+## Infinite subsequences · 无穷反例子列的设定
 
-For a quick check of [just the table](checkE10Labels.py), run `python3 checkE10Labels.py`. 这条可选命令只核验表格结构与标签分布。
-
-## What is fixed? | 固定的是什么？
-
-Write $F_j(X)=1+X+\cdots+X^{j-1}$. In the cases studied here a hypothetical counterexample has exact prime powers $p^2,Z^4,W^e,q$ with $q$ the Euler prime. The list need not exhaust the prime factors. In particular,
+Write $F_j(X)=1+X+\cdots+X^{j-1}$. In the two-supplier branch studied here a hypothetical counterexample has exact prime powers $p^2,Z^4,W^e,q$ with $q$ the Euler prime. The list need not exhaust the prime factors. In particular,
 
 $$
 F_5(Z)=pJ,\qquad F_{e+1}(W)=pJ_2,\qquad F_3(p)=Aq,\qquad
@@ -64,7 +54,7 @@ $$
 
 The label $e$ is the exponent of **one** prime $W$, not the number of prime divisors of $N$. Because $\sigma$ is multiplicative, all the divisor sums together must supply exactly $e$ factors of $W$. A square row $x^2$ contributes $v_W(x^2+x+1)$ of them.
 
-在这里研究的反例分支中，$p^2,Z^4,W^e,q$ 是四个精确素数幂，$q$ 为欧拉素数，仍允许其他素因子。$e$ 只表示 $W$ 在 $N$ 中的指数。由约数和的乘法性，各行要合计给出恰好 $e$ 份 $W$；例如平方行 $x^2$ 给出的份数为 $v_W(x^2+x+1)$。
+在这一双供给者分支中，$p^2,Z^4,W^e,q$ 是四个精确素数幂，$q$ 为欧拉素数，仍允许其他素因子。$e$ 只表示 $W$ 在 $N$ 中的指数。由约数和的乘法性，各行要合计给出恰好 $e$ 份 $W$；例如平方行 $x^2$ 给出的份数为 $v_W(x^2+x+1)$。
 
 ### Notation | 记号
 
@@ -72,11 +62,13 @@ Along the proposed infinite subsequence, write $[x]=\lim \log(x)/\log(W)$ when d
 
 以上方括号表示沿所取子列的相对对数大小。$K_Z$ 是除两条主高次行外，其余指数至少为四的行给 $Z$ 的总份数。各稿中局部记号以所在小节为准。
 
-## Scope and submissions · 结论和提交范围
+## Scope and original material · 范围与旧版资料
 
-The notes work on **infinite subsequences of specified types**, conditional on the [cited integer abc and truncated Vojta statements and the preceding reductions](PREREQUISITES.md). The files cover selected branches. They do not give a global effective bound, eliminate all finite exceptions, or establish the radical inequality in full. A label is a possible allocation. The numerical checks verify particular deductions from the inputs.
+The project uses the cited integer abc theorem and [effective truncated Vojta, Theorem A](https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/Vojtas-conjecture-and-strong-Bombieri-Lang-December-11-2026/build/main.tex#L223-L269) with their stated hypotheses. For the latter, any fixed dimension is allowed. Excluding infinite subsequences, obtaining a computable range, disposing of the individual integers and completing the global proof are separate obligations.
 
-公开资料只处理指定分配的无穷反例子列，沿用手册列出的外部定理和归约。未给出全局有效界，未排尽有限例外，根基不等式的全称命题仍未证明。标签是分配方式，计算核验只覆盖明确写出的步骤。
+本项目按原文假设引用整数 abc 和任意固定维数的有效截断 Vojta 定理 A。排除无穷子列、建立有效范围、逐例排除和全局合并分别记录。当前仍缺完整证明。
 
-Please include the hypotheses you use, the interval or IDs covered, a proof or reproducible check, and what remains. English and Chinese are both welcome.
-请注明所用假设、覆盖区间或编号、证明或复算方法，以及仍未解决的情形。中英文均可。
+- [Sextic notes · 六次前稿](e6.md) · [Endpoint proof · 端点补证](sixEndpoint.md) · [Historical task list · 原两题](https://github.com/undertaker8-6/Radical-Bound-for-Odd-Perfect-Numbers-e6-e10/blob/1670dbc16183b6b92de48aa6d7151634d17e1b39/OPEN_CASES.md)
+- [Decic notes · 十次前稿](e10.md) · [Original replay · 原复算](e10/README.md) · [139 labels · 原表](e10-labels.csv)
+
+The original replay still reports 23 entries as open at that stage. The status is retained for reproducibility. The current work is listed above. 原表的 open 字段只记录两轮旧筛之后的状态，保留以便重放。

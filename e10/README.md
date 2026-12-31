@@ -2,6 +2,8 @@
 
 [Notes · 数学分稿](../e10.md) · [Inputs · 前置引理](../PREREQUISITES.md) · [Table · 入口表](../e10-labels.csv) · [Open cases · 未决分支](../OPEN_CASES.md)
 
+> **Archive · 旧版复算。** The 23 labels marked open are covered for this call by [gfhdhytghd's index](https://github.com/gfhdhytghd/math/blob/9b6f9f1760682ec439fa1ae091688c224922434c/odd-perfect-e6-e10/label-index.csv). Use [the new tables](../cases/README.md) for current work. 请直接接续新表，原程序保留当时的 open 输出。
+
 **Run from the repository root.** Use Node.js 18 or newer. Tested with Node.js 24.21.0. No npm installation, Python, network access or credentials are required for the decic replay. The Python table check is optional.
 
 **从仓库根目录运行。** 十次主程序只用 Node.js 内置模块，建议使用 18 或更新版本。无需安装依赖、联网或提供账号凭据。另有一个可选的 Python 表格检查器。
@@ -17,7 +19,7 @@ node e10/replay.cjs
 | Input · 入口表 | 139 | Unique keys with all fields regenerated · 重建所有字段并逐键比对 |
 | screen-1 | 98 | First test covers all required partitions · 第一轮覆盖全部所需分拆 |
 | screen-2 | 18 | Supplementary tests needed · 还需补充判据 |
-| open | 23 | 4 QQ and 19 QE for further work · 4 项 QQ 与 19 项 QE 留给后续研究 |
+| open | 23 | 4 QQ and 19 QE before the follow-up · 后续稿之前的 4 项 QQ 与 19 项 QE |
 
 The reference run recorded 87,319 negative certificates and 3,293 zero-slack certificates. These count search leaves, not labels. Earlier per-section logs may count shared steps more than once. The status and all label fields, rather than a particular simplex pivot sequence, are compared with the supplied CSV.
 
@@ -56,7 +58,7 @@ The first command generates the 139 rows from the constraints alone. Write to a 
 
 1. [region.cjs](region.cjs) specifies the type-0 entry polyhedron with 34 weak inequalities and 33 groups of alternatives. A row means $\ge0$. Each group requires at least one nonnegative member. The 16 base coordinates are $R,D+2,\omega,\beta,\mu,h,c,D+2-\gamma,E,i,F,u,v,\mathcal B_*,k,K$. Here $D=P-2R$, $\mu=6R+1-2P-\lambda$, $i=u=0$. The next six slots are row sizes, followed by a shared strict slack. The interpolation and valuation constraints are inputs. No other distribution is generated.
 2. [allocations.cjs](allocations.cjs) enumerates the integer choices and sources of $H$, partitions $U=10-\lambda-h-K-k$, then assigns ordinary inputs when needed. See [the type-0 model](../e10.md#tenuzeroz).
-3. [preliminary.cjs](preliminary.cjs) applies the initial double and single criteria, including [the three-share supplement](../e10.md#tenuzerozthree). [screens.cjs](screens.cjs) applies [the first](../e10.md#tenwzeroz) and [second](../e10.md#tenwzerozplus) screens. They are interleaved by label. The zero-crossing labels remain open by design.
+3. [preliminary.cjs](preliminary.cjs) applies the initial double and single criteria, including [the three-share supplement](../e10.md#tenuzerozthree). [screens.cjs](screens.cjs) applies [the first](../e10.md#tenwzeroz) and [second](../e10.md#tenwzerozplus) screens. They are interleaved by label. The original zero-crossing status is preserved for comparison.
 4. [replay.cjs](replay.cjs) compares the result with the CSV **after** classification. A missing or duplicated key, a mismatched field or an unverified required step raises an error.
 
 程序按编号 0 的条件重建。入口有 34 条弱不等式和 33 组析取，每组至少一项非负。接着按整数份数、主行来源、给付分拆和必要的普通行来源逐层筛选。两轮按标签交错运行。只有完成分类后才读取参考表。编号缺失、重复、字段不符或所需判据未证都会报错。

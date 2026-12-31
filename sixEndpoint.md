@@ -1,8 +1,10 @@
 # Excluding the sextic endpoint · 六次单交叉的端点补证
 
-[Overview · 总览](README.md) · [Inputs · 前置引理](PREREQUISITES.md) · [Earlier notes · 前稿](e6.md) · [Review · 讨论](https://github.com/undertaker8-6/Radical-Bound-for-Odd-Perfect-Numbers-e6-e10/issues/1)
+[Overview · 总览](README.md) · [Inputs · 前置引理](PREREQUISITES.md) · [Earlier notes · 前稿](e6.md) · [Original issue · 原题](https://github.com/undertaker8-6/Radical-Bound-for-Odd-Perfect-Numbers-e6-e10/issues/1)
 
-**Conditional result for review.** With $e=6$ and $(\nu,g,h)=(1,0,3)$, the earlier closed bound and the argument below give
+> [Follow-up by gfhdhytghd](https://github.com/gfhdhytghd/math/blob/9b6f9f1760682ec439fa1ae091688c224922434c/odd-perfect-e6-e10/research/e6-ancestors.md) · [Current tasks](OPEN_CASES.md). 本页记录端点推导，本轮已采用合作者对该分配的全区间结论。
+
+**Original endpoint result.** With $e=6$ and $(\nu,g,h)=(1,0,3)$, the earlier closed bound and the argument below give
 
 $$
                       \frac45 < R < \frac{17}{15}.

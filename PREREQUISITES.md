@@ -2,9 +2,9 @@
 
 [Overview · 总览](README.md) · [Branch table · 分支表](OPEN_CASES.md) · [Six · 六次](e6.md) · [Ten · 十次](e10.md)
 
-This handbook fixes the hypotheses used in the two calls. **External input** means a result used in the form cited. **Reduction input** means a step of the proposed reduction that contributors may assume explicitly. **Local argument** means the proof or calculation is supplied here or in the linked note. A contribution may replace any input by a proof or identify a missing hypothesis.
+The [current table](OPEN_CASES.md) states the scope for each active case. Sections 1–3 below give shared inputs. Later local and entry lemmas apply only under their own hypotheses. **External input** means a result used in the form cited. **Reduction input** means a step of the proposed reduction that contributors may assume explicitly. **Local argument** means the proof or calculation is supplied here or in the linked note. A contribution may replace any input by a proof or identify a missing hypothesis.
 
-本手册只列两个协作题所需的前提。**外部输入**按链接中的版本引用。**归约输入**是本研究路线的前提，引用时请列明条件。**局部论证**在本页或所链接分稿中给出。欢迎指出缺失假设，或用独立证明替换输入。
+新分配先看[适用范围](OPEN_CASES.md)。第 1 至 3 节提供共同入口，后文涉及旧两题的局部引理按原假设使用。**外部输入**按链接中的版本引用。**归约输入**是本研究路线的前提，引用时请列明条件。**局部论证**在本页或所链接分稿中给出。欢迎指出缺失假设，或用独立证明替换输入。
 
 ## 1. External inputs · 外部输入
 
@@ -26,6 +26,10 @@ $$
 Here $d(F)=\log|\operatorname{Disc} F|/[F:\mathbb Q]$. The count uses one contact per eligible finite place, weighted by the logarithm of the residue field size and divided by $[F:\mathbb Q]$. These notes use rational points, principally with $K=\mathbb Q$.
 
 取光滑、固有、整的数域簇，约化几何正规交叉除子和大线丛。模型、除去的有限处、次数上限和高度取法按原文。截断计数在交点处也只计该处一次。这里用有理点的情形。两条外部输入各有精确的适用条件，不能据此直接给出本问题的全局搜索上限。
+
+**Arbitrary fixed dimension · 任意固定维数。** We use the cited Theorem A as a theorem. For rational points take the point-degree bound $r=1$. This parameter bounds $[K(x):K]$, not the dimension of $X$. For each fixed smooth proper integral model over the number field, check the geometric normal crossings, big bundle, places and height presentations required above. Track its exceptional closed subset and constant. No uniformity in a varying family of models is assumed.
+
+本项目将上引定理 A 作为定理使用。点次数上界 $r$ 与簇的维数无关，有理点可取 $r=1$。对每个固定维数的模型分别核对假设，保留各自的例外闭集和常数。这满足[供给路径论证](https://github.com/gfhdhytghd/math/blob/9b6f9f1760682ec439fa1ae091688c224922434c/odd-perfect-e6-e10/research/e6-paths.md)所需的维数范围。路径、祖先及斜率结论按合作者稿件引用，不能仅凭定理的维数范围直接推出。
 
 ## 2. Rows and sizes · 供给与大小
 
@@ -133,7 +137,7 @@ The correction $\mathcal B_*$ in the entry inequalities accounts for sources out
 
 修正量 $\mathcal B_*$ 对外部高次列按上述系数计大小，另对 $p$ 以外且 $m_z=0$ 的平方列计两倍大小。分配到某行的两份都在 Q、B 之外时，要从这项扣两倍。两份都在 Q、B 内时，另从 $a_*=4+2\beta+2\omega-R-h$ 扣一倍。入口对这两个预算的约束作为输入。
 
-## 7. Where the inputs stop · 两个题目的边界
+## 7. Original calls · 原两题的适用边界
 
 - **Six.** [sixS](e6.md#sixs) assumes $W^3\mid q+1$, $Q\ge 2R+4+\gamma$ and the earlier one-crossing restrictions. At $R=17/15$ the strict bound $2P<8$ is an input. Apply [sixWLower](e6.md#sixwlower) before [sixX](e6.md#sixx). The [endpoint proof](sixEndpoint.md) lists the remaining angle, residue and source hypotheses. The bounds for $R>1$ cannot simply be extended to $R\le1$.
 - **Ten.** In type 0 the reduction gives $Z\nmid A$, $Z^2\mid q+1$ and $s=[H]=R+(k+v)/2<2R$. The double-pole step uses the three-adic separation input $Z^a\mid f(H)\Rightarrow[H]\ge aR$ for $a\ge2$ on the common component. This excludes two poles. The remaining [entry inequalities](e10/region.cjs) and the [source restrictions](e10.md#tenuzeroz) are conditional inputs to the [replay](e10/README.md). When $\lambda=h=k=0$, none of $W\mid J,G,f(H)$ is available from those valuations.
