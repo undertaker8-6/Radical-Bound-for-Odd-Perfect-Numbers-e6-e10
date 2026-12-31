@@ -9,9 +9,9 @@ N\text{ odd},\quad \sigma(N)=2N,\quad 3\nmid N
 \operatorname{rad}(N)=\prod_{\ell\mid N,\ \ell\ \mathrm{prime}}\ell.
 $$
 
-We are looking for collaborators on two specific cases of this **radical inequality**, not claiming to settle the existence of odd perfect numbers. See the [open issues](https://github.com/undertaker8-6/Radical-Bound-for-Odd-Perfect-Numbers-e6-e10/issues) to pick a subproblem. A referee-style check of one lemma or a precise objection is just as welcome as a new proof.
+We are looking for collaborators on two specific cases of this **radical inequality**, not claiming to settle the existence of odd perfect numbers. See the [open issues](https://github.com/undertaker8-6/Radical-Bound-for-Odd-Perfect-Numbers-e6-e10/issues) to pick a subproblem. We welcome new lemmas, sharper bounds and proofs excluding even a single open family.
 
-本仓库招募合作者研究上面的**根基不等式**。这里的两个指数来自一条特定的反证路线，不是奇完全数存在性问题的全部情形。欢迎在 [Issues](https://github.com/undertaker8-6/Radical-Bound-for-Odd-Perfect-Numbers-e6-e10/issues) 里认领一个子问题，独立核查一个引理，或指出具体缺口。
+本仓库招募合作者研究上面的**根基不等式**。这里的两个指数来自一条特定的反证路线，不是奇完全数存在性问题的全部情形。欢迎在 [Issues](https://github.com/undertaker8-6/Radical-Bound-for-Odd-Perfect-Numbers-e6-e10/issues) 里认领一个子问题，提出新引理、改进现有界，或排除一族尚未解决的分配。
 
 ## What is fixed? | 固定的是什么？
 
@@ -36,8 +36,8 @@ Along the proposed infinite subsequence, write $[x]=\lim \log(x)/\log(W)$ when d
 
 | Exponent | First problem | 首个任务 |
 |:--|:--|:--|
-| [**e = 6**](e6.md) | Test the endpoint $R=17/15$ when $(\nu,g,h)=(1,0,3)$. | 检查端点能否取到，或改进现有上界。 |
-| [**e = 10**](e10.md) | Audit the proposed reduction from 139 to 23 labels in one distribution with $5R>11$, $g=2$, $K_Z=0$. | 复核单行双份分配的筛选，或处理零交叉的余项。 |
+| [**e = 6**](e6.md) | Try to exclude the endpoint $R=17/15$ when $(\nu,g,h)=(1,0,3)$. | 尝试排除等号情形或改进现有上界。 |
+| [**e = 10**](e10.md) | Find a new argument for the QQ or QE families at $\lambda=h=0$ in the single-row distribution. | 用新论证排除单行双份分配中的 QQ 或 QE 余项。 |
 
 The links above open bilingual guides with selected Chinese proof notes. The [allocation table](e10-labels.csv) gives every input label for the proposed 139-to-23 reduction. The two standalone checks for the sextic case are [sixSHigh.cjs](sixSHigh.cjs) and [sixX.cjs](sixX.cjs). This is a focused selection. Earlier lemmas invoked by the notes are inputs where their proofs are not included.
 
