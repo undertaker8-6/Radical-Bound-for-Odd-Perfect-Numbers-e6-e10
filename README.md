@@ -5,8 +5,8 @@
 $$
 N\text{ odd},\quad \sigma(N)=2N,\quad 3\nmid N
 \quad\stackrel{?}{\Longrightarrow}\quad
-\operatorname{rad}(N)<\sqrt N,\qquad
-\operatorname{rad}(N)=\prod_{\ell\mid N,\ \ell\ \mathrm{prime}}\ell.
+\mathrm{rad}(N) \lt \sqrt{N},\qquad
+\mathrm{rad}(N)=\prod_{\ell\mid N,\ \ell\ \mathrm{prime}}\ell.
 $$
 
 We are looking for collaborators on two specific cases of this **radical inequality**, not claiming to settle the existence of odd perfect numbers. See the [open issues](https://github.com/undertaker8-6/Radical-Bound-for-Odd-Perfect-Numbers-e6-e10/issues) to pick a subproblem. We welcome new lemmas, sharper bounds and proofs excluding even a single open family.
