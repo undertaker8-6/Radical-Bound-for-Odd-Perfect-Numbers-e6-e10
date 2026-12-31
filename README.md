@@ -2,7 +2,7 @@
 
 For an odd perfect number $N$ with $3\nmid N$, must the product of its distinct prime factors be less than $\sqrt N$?
 
-若 $N$ 是奇完全数且 $3\nmid N$，是否一定有$\mathrm{rad}(N) \lt \sqrt{N}$？
+若 $N$ 是奇完全数且 $3\nmid N$，是否一定有 $\mathrm{rad}(N) \lt \sqrt{N}$ ？
 
 $$
 N\text{ odd},\quad \sigma(N)=2N,\quad 3\nmid N
