@@ -9,6 +9,13 @@ $$
           \ \lt\ \sqrt N\ ?
 $$
 
+$$
+N\text{ odd},\quad \sigma(N)=2N,\quad 3\nmid N
+\quad\stackrel{?}{\Longrightarrow}\quad
+\mathrm{rad}(N) \lt \sqrt{N},\qquad
+\mathrm{rad}(N)=\prod_{\ell\mid N,\ \ell\ \mathrm{prime}}\ell.
+$$
+
 [Prerequisite lemmas · 前置引理](PREREQUISITES.md) · [Open cases · 未决分支表](OPEN_CASES.md) · [All issues · 讨论](https://github.com/undertaker8-6/Radical-Bound-for-Odd-Perfect-Numbers-e6-e10/issues)
 
 ## Two ways to contribute · 两个协作题
